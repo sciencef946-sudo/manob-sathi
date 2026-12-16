@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""মানব সাথি ৩.০ — স্যাটেলাইট ম্যাপে দোকান খুঁজুন, স্টক জানুন, ন্যায্য দামে কিনুন।"""
+"""কেনাকাটা — স্যাটেলাইট ম্যাপে দোকান খুঁজুন, স্টক জানুন, ন্যায্য দামে কিনুন।"""
 import base64, hmac, html, json, os, uuid, zlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -14,7 +14,7 @@ try:
 except Exception:  # altair না থাকলে চার্ট বাদ যাবে, অ্যাপ চলবে
     alt = None
 
-st.set_page_config(page_title="মানব সাথি", page_icon="🛰️", layout="wide", initial_sidebar_state="expanded")
+st.set_page_config(page_title="কেনাকাটা", page_icon="🛰️", layout="wide", initial_sidebar_state="expanded")
 
 # ======================================================================
 #  কনফিগ
